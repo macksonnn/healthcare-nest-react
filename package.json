@@ -1,0 +1,19 @@
+{
+  "name": "healthcare-monorepo",
+  "private": true,
+  "description": "Healthcare CRUD - NestJS + Next.js monorepo",
+  "scripts": {
+    "infra:up": "docker compose -f infra/docker-compose.yml up -d",
+    "infra:down": "docker compose -f infra/docker-compose.yml down",
+    "api:install": "cd apps/api && npm install",
+    "api:dev": "cd apps/api && npm run start:dev",
+    "api:test": "cd apps/api && npm run test",
+    "api:test:e2e": "cd apps/api && npm run test:e2e",
+    "web:install": "cd apps/web && npm install",
+    "web:dev": "cd apps/web && npm run dev",
+    "web:test": "cd apps/web && npm run test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
