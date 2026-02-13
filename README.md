@@ -1,4 +1,4 @@
-# Healthcare CRUD – Monorepo Full-Stack
+# Healthcare CRUD – Full-Stack Nest+React
 
 **PT** · Projeto production-ready com backend NestJS, frontend Next.js, PostgreSQL, Redis, testes automatizados e Docker.  
 **EN** · Production-ready monorepo with NestJS backend, Next.js frontend, PostgreSQL, Redis, automated tests, and Docker.
